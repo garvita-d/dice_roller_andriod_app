@@ -1,6 +1,6 @@
 # first_app
 
-A new Flutter project.
+this is my first app built using flutter and dart which is a very basic dice roller, helped me learn about stateful and stateless widgets, how to add images and randomly display a image with random function imported
 
 ## Getting Started
 
